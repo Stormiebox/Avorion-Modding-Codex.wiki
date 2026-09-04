@@ -13,6 +13,7 @@
 > Mentions of `Avorion_Mega_Stub.lua` are mostly from me. As it is a mega stub compacted from `Avorion Stubs` for ease of access with VS Code.
 > There may be other mentions to files or directories you do not own. This is normal. Mostly aimed at me (Stormbox). As I often use this codex for my own references.
 ---
+
 ## 📑 Table of Contents
 
 1. [🏁 Start Here — Core Concepts](#-start-here--core-concepts)
@@ -1346,6 +1347,8 @@ This generalizes past this one library: any shared helper whose config is "pass 
 ### Loading screen tips can be hijacked, not extended
 
 The list of loading-screen hint text is hardcoded client-side (`LoadingScreenTipSelector.cpp`) with no Lua-exposed array to append to. You can't add *new* tips, but you can override the text of an *existing* vanilla tip via a `.po` localization override, which lets you slip in custom lore or an easter egg wherever the engine happens to roll that particular vanilla tip.
+
+> ⚠️ Untested: This has not been throughouly tested to prove it actually works.
 
 ### Sector material strength (balancing reference)
 
