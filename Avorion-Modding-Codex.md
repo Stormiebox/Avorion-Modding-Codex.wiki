@@ -13,9 +13,6 @@
 > Mentions of `Avorion_Mega_Stub.lua` are mostly from me. As it is a mega stub compacted from `Avorion Stubs` for ease of access with VS Code.
 > There may be other mentions to files or directories you do not own. This is normal. Mostly aimed at me (Stormbox). As I often use this codex for my own references.
 ---
-> This document will also mention MCP and Python content quite often. That is more aimed at myself (Stormbox). As I do run a local MCP server on an old PC which helps immensely when I'm scrounging through Avorion resources.
-> Python scripts I utilize to quickly help me find certain snippets, functions, etc. And it's very helpful with compiling mods and other stuff too.
-
 ## 📑 Table of Contents
 
 1. [🏁 Start Here — Core Concepts](#-start-here--core-concepts)
