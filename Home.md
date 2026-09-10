@@ -2,7 +2,7 @@
 
 The **Avorion Modding Codex** is a practical, field-tested guide to Avorion's Lua modding API — written by a modder, for modders. It's not a copy of the official API documentation, and it's not a tutorial series. It's a collection of hard-won, verified lessons about how the engine actually behaves: the gotchas that don't show up in the docs, the silent failures that never throw an error, and the patterns that hold up once real players are hitting them on a live server.
 
-**👉 Start reading: [`Avorion Modding Codex`](https://github.com/Stormiebox/Avorion-Modding-Codex/wiki)**
+**👉 Start reading: [`Avorion Modding Codex`](https://github.com/Stormiebox/Avorion-Modding-Codex/wiki/Avorion-Modding-Codex)**
 
 ---
 
